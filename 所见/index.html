@@ -15,19 +15,12 @@
 
   <body>
     <header>
-      <h1>所见</h1>
+      <h1 class="page-title">所见</h1>
     </header>
 
     <main>
       <div class="所见"></div>
     </main>
 
-    <script>
-      fetch("所见.json")
-        .then((r) => r.text())
-        .then((text) => {
-          document.querySelector(".所见").innerHTML = "<pre>" + text + "</pre>";
-        });
-    </script>
   </body>
 </html>
